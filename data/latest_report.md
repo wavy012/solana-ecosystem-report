@@ -1,28 +1,29 @@
 # Solana Ecosystem Report
-_Generated 2026-12-04T18:37:28+00:00_
+_Generated 2026-12-05T01:29:23+00:00_
 
 ## Anomalies
 
-- **[CRITICAL]** TPS spike: 2840.68 vs rolling baseline 1667.77 (70.3%).
-- **[WARNING]** Validator delinquency at 5.35% (>= 5% threshold).
+- **[CRITICAL]** TPS spike: 3098.79 vs rolling baseline 1713.39 (80.9%).
+- **[WARNING]** Validator delinquency at 5.05% (>= 5% threshold).
+- **[INFO]** SOL price down 19.07% in 24h (>= 10% threshold).
 
 ## Network performance
 
 | Metric | Value |
 |---|---|
-| Current slot | 477,477,069 |
+| Current slot | 477,592,146 |
 | Current epoch | 1,105 |
-| Epoch progress | 27.1% |
-| Avg TPS (recent) | 2,840.68 |
-| Max TPS (recent) | 3,576.68 |
-| Avg slot time | 214.26 ms |
+| Epoch progress | 53.74% |
+| Avg TPS (recent) | 3,098.79 |
+| Max TPS (recent) | 3,693.1 |
+| Avg slot time | 214.19 ms |
 | Cluster health | ok |
 
 ## Validator status
 
-- Active validators: **637**
-- Delinquent validators: **36**
-- Delinquency rate: **5.35%**
+- Active validators: **639**
+- Delinquent validators: **34**
+- Delinquency rate: **5.05%**
 - Total active stake: **420,381,217.02 SOL**
 - Median commission: **5%**
 
@@ -45,14 +46,14 @@ _Generated 2026-12-04T18:37:28+00:00_
 
 | Metric | Value |
 |---|---|
-| SOL price | $63.18 |
-| 24h price change | -5.47% |
-| Market cap | $37,536,444,796.87386 |
-| 24h volume | $5,981,704,713.360841 |
-| Solana TVL | $4,305,666,752 |
-| TVL 24h change | -6.76% |
-| DEX volume (24h) | $2,532,778,955.67 |
-| Stablecoin supply | $12,207,140,542.080002 |
+| SOL price | $55.84 |
+| 24h price change | -19.07% |
+| Market cap | $33,139,790,730.894596 |
+| 24h volume | $8,202,599,327.335471 |
+| Solana TVL | $3,966,108,268 |
+| TVL 24h change | -4.3% |
+| DEX volume (24h) | $2,368,601,369.9100003 |
+| Stablecoin supply | $12,458,641,492.529999 |
 | Median tx fee | — |
 | Est. REV / block | $— |
 
