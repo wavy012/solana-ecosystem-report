@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-05T01:29:23+00:00",
+  "generated_at_utc": "2026-12-05T09:40:15+00:00",
   "network_performance": {
-    "current_slot": 477592146,
+    "current_slot": 477729773,
     "current_epoch": 1105,
-    "epoch_progress_pct": 53.74,
-    "slot_index_in_epoch": 232146,
+    "epoch_progress_pct": 85.6,
+    "slot_index_in_epoch": 369774,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 3098.79,
-    "max_tps_recent": 3693.1,
-    "avg_slot_time_ms": 214.19,
-    "latest_block_time_unix": 1796434155,
+    "avg_tps_recent": 1385.75,
+    "max_tps_recent": 2242.87,
+    "avg_slot_time_ms": 213.89,
+    "latest_block_time_unix": 1796463605,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -94,13 +94,13 @@
     "zero_commission_validator_count": 209
   },
   "economic_indicators": {
-    "sol_price_usd": 55.84,
-    "sol_price_change_24h_pct": -19.07,
-    "sol_market_cap_usd": 33139790730.894596,
-    "sol_24h_volume_usd": 8202599327.335471,
-    "solana_tvl_usd": 3966108268,
-    "solana_tvl_change_24h_pct": -4.3,
-    "solana_dex_volume_24h_usd": 2368601369.9100003,
+    "sol_price_usd": 56.94,
+    "sol_price_change_24h_pct": -14.87,
+    "sol_market_cap_usd": 33765512808.01538,
+    "sol_24h_volume_usd": 9814838840.98251,
+    "solana_tvl_usd": 4008303800,
+    "solana_tvl_change_24h_pct": -9.82,
+    "solana_dex_volume_24h_usd": 2383109754.9100003,
     "solana_stablecoin_supply_usd": 12458641492.529999,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
@@ -143,14 +143,6 @@
   },
   "anomalies": [
     {
-      "metric": "avg_tps_recent",
-      "severity": "critical",
-      "message": "TPS spike: 3098.79 vs rolling baseline 1713.39 (80.9%).",
-      "value": 3098.79,
-      "baseline": 1713.39,
-      "deviation_pct": 80.9
-    },
-    {
       "metric": "delinquency_pct",
       "severity": "warning",
       "message": "Validator delinquency at 5.05% (>= 5% threshold).",
@@ -160,8 +152,8 @@
     {
       "metric": "sol_price_change_24h_pct",
       "severity": "info",
-      "message": "SOL price down 19.07% in 24h (>= 10% threshold).",
-      "value": -19.07,
+      "message": "SOL price down 14.87% in 24h (>= 10% threshold).",
+      "value": -14.87,
       "threshold": 10
     }
   ]
