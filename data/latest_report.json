@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-06T00:43:38+00:00",
+  "generated_at_utc": "2026-12-06T08:27:53+00:00",
   "network_performance": {
-    "current_slot": 477983424,
+    "current_slot": 478114087,
     "current_epoch": 1106,
-    "epoch_progress_pct": 44.31,
-    "slot_index_in_epoch": 191425,
+    "epoch_progress_pct": 74.56,
+    "slot_index_in_epoch": 322088,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1448.39,
-    "max_tps_recent": 1853.67,
-    "avg_slot_time_ms": 213.38,
-    "latest_block_time_unix": 1796517809,
+    "avg_tps_recent": 1377.08,
+    "max_tps_recent": 1927.28,
+    "avg_slot_time_ms": 213.58,
+    "latest_block_time_unix": 1796545666,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 636,
-    "delinquent_validator_count": 38,
-    "delinquency_pct": 5.64,
+    "active_validator_count": 638,
+    "delinquent_validator_count": 36,
+    "delinquency_pct": 5.34,
     "total_active_stake_sol": 416118878.33,
     "top_validators_by_stake": [
       {
@@ -89,19 +89,19 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.25,
+    "avg_commission_pct": 13.38,
     "median_commission_pct": 5.0,
-    "zero_commission_validator_count": 210
+    "zero_commission_validator_count": 209
   },
   "economic_indicators": {
-    "sol_price_usd": 57.26,
-    "sol_price_change_24h_pct": 1.4,
-    "sol_market_cap_usd": 33982668367.95138,
-    "sol_24h_volume_usd": 7123995743.053647,
-    "solana_tvl_usd": 3977052176,
-    "solana_tvl_change_24h_pct": -10.52,
-    "solana_dex_volume_24h_usd": 2356731885.9100003,
-    "solana_stablecoin_supply_usd": 12458641492.529999,
+    "sol_price_usd": 59.08,
+    "sol_price_change_24h_pct": 2.89,
+    "sol_market_cap_usd": 35039753589.69108,
+    "sol_24h_volume_usd": 7046094608.810519,
+    "solana_tvl_usd": 4017106926,
+    "solana_tvl_change_24h_pct": 1.54,
+    "solana_dex_volume_24h_usd": 2261411097.5600004,
+    "solana_stablecoin_supply_usd": 12367180881.66,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
   },
@@ -145,8 +145,8 @@
     {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 5.64% (>= 5% threshold).",
-      "value": 5.64,
+      "message": "Validator delinquency at 5.34% (>= 5% threshold).",
+      "value": 5.34,
       "threshold": 5
     }
   ]
