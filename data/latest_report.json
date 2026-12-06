@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-05T18:34:52+00:00",
+  "generated_at_utc": "2026-12-06T00:43:38+00:00",
   "network_performance": {
-    "current_slot": 477879883,
+    "current_slot": 477983424,
     "current_epoch": 1106,
-    "epoch_progress_pct": 20.34,
-    "slot_index_in_epoch": 87884,
+    "epoch_progress_pct": 44.31,
+    "slot_index_in_epoch": 191425,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 2040.64,
-    "max_tps_recent": 2490.87,
-    "avg_slot_time_ms": 213.99,
-    "latest_block_time_unix": 1796495682,
+    "avg_tps_recent": 1448.39,
+    "max_tps_recent": 1853.67,
+    "avg_slot_time_ms": 213.38,
+    "latest_block_time_unix": 1796517809,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 638,
-    "delinquent_validator_count": 36,
-    "delinquency_pct": 5.34,
+    "active_validator_count": 636,
+    "delinquent_validator_count": 38,
+    "delinquency_pct": 5.64,
     "total_active_stake_sol": 416118878.33,
     "top_validators_by_stake": [
       {
@@ -89,18 +89,18 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.22,
+    "avg_commission_pct": 13.25,
     "median_commission_pct": 5.0,
     "zero_commission_validator_count": 210
   },
   "economic_indicators": {
-    "sol_price_usd": 56.43,
-    "sol_price_change_24h_pct": -10.85,
-    "sol_market_cap_usd": 33467835487.8272,
-    "sol_24h_volume_usd": 10498789152.722906,
-    "solana_tvl_usd": 3901317678,
-    "solana_tvl_change_24h_pct": -12.23,
-    "solana_dex_volume_24h_usd": 2369211062.9100003,
+    "sol_price_usd": 57.26,
+    "sol_price_change_24h_pct": 1.4,
+    "sol_market_cap_usd": 33982668367.95138,
+    "sol_24h_volume_usd": 7123995743.053647,
+    "solana_tvl_usd": 3977052176,
+    "solana_tvl_change_24h_pct": -10.52,
+    "solana_dex_volume_24h_usd": 2356731885.9100003,
     "solana_stablecoin_supply_usd": 12458641492.529999,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
@@ -145,16 +145,9 @@
     {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 5.34% (>= 5% threshold).",
-      "value": 5.34,
+      "message": "Validator delinquency at 5.64% (>= 5% threshold).",
+      "value": 5.64,
       "threshold": 5
-    },
-    {
-      "metric": "sol_price_change_24h_pct",
-      "severity": "info",
-      "message": "SOL price down 10.85% in 24h (>= 10% threshold).",
-      "value": -10.85,
-      "threshold": 10
     }
   ]
 }
