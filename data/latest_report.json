@@ -1,106 +1,106 @@
 {
-  "generated_at_utc": "2026-12-07T05:46:09+00:00",
+  "generated_at_utc": "2026-12-07T18:10:56+00:00",
   "network_performance": {
-    "current_slot": 478473384,
-    "current_epoch": 1107,
-    "epoch_progress_pct": 57.73,
-    "slot_index_in_epoch": 249384,
+    "current_slot": 478683310,
+    "current_epoch": 1108,
+    "epoch_progress_pct": 6.32,
+    "slot_index_in_epoch": 27311,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1799.24,
-    "max_tps_recent": 2362.8,
-    "avg_slot_time_ms": 213.18,
-    "latest_block_time_unix": 1796622359,
+    "avg_tps_recent": 2988.65,
+    "max_tps_recent": 3665.02,
+    "avg_slot_time_ms": 212.99,
+    "latest_block_time_unix": 1796667046,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 639,
-    "delinquent_validator_count": 35,
-    "delinquency_pct": 5.19,
-    "total_active_stake_sol": 415666810.1,
+    "active_validator_count": 637,
+    "delinquent_validator_count": 37,
+    "delinquency_pct": 5.49,
+    "total_active_stake_sol": 414556238.96,
     "top_validators_by_stake": [
       {
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "activated_stake_sol": 16274084.16,
-        "stake_share_pct": 3.915,
+        "activated_stake_sol": 16274243.41,
+        "stake_share_pct": 3.926,
         "commission_pct": 0
       },
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "activated_stake_sol": 16122930.01,
-        "stake_share_pct": 3.879,
+        "activated_stake_sol": 16182802.06,
+        "stake_share_pct": 3.904,
         "commission_pct": 7
       },
       {
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "activated_stake_sol": 11313098.23,
-        "stake_share_pct": 2.722,
+        "activated_stake_sol": 11051685.43,
+        "stake_share_pct": 2.666,
         "commission_pct": 0
       },
       {
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
         "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "activated_stake_sol": 10151958.46,
-        "stake_share_pct": 2.442,
+        "activated_stake_sol": 10154922.51,
+        "stake_share_pct": 2.45,
         "commission_pct": 0
       },
       {
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "activated_stake_sol": 10030193.98,
-        "stake_share_pct": 2.413,
+        "activated_stake_sol": 10081223.46,
+        "stake_share_pct": 2.432,
         "commission_pct": 10
       },
       {
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "activated_stake_sol": 9023172.1,
-        "stake_share_pct": 2.171,
+        "activated_stake_sol": 9027322.79,
+        "stake_share_pct": 2.178,
         "commission_pct": 7
       },
       {
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
         "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "activated_stake_sol": 8846835.16,
-        "stake_share_pct": 2.128,
+        "activated_stake_sol": 8860042.93,
+        "stake_share_pct": 2.137,
         "commission_pct": 5
       },
       {
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "activated_stake_sol": 7926475.22,
-        "stake_share_pct": 1.907,
+        "activated_stake_sol": 7932067.84,
+        "stake_share_pct": 1.913,
         "commission_pct": 7
       },
       {
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "activated_stake_sol": 6930093.7,
-        "stake_share_pct": 1.667,
+        "activated_stake_sol": 6931307.94,
+        "stake_share_pct": 1.672,
         "commission_pct": 0
       },
       {
         "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
         "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "activated_stake_sol": 6389601.15,
-        "stake_share_pct": 1.537,
+        "activated_stake_sol": 6409411.43,
+        "stake_share_pct": 1.546,
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.51,
+    "avg_commission_pct": 13.37,
     "median_commission_pct": 5,
-    "zero_commission_validator_count": 209
+    "zero_commission_validator_count": 210
   },
   "economic_indicators": {
-    "sol_price_usd": 61.61,
-    "sol_price_change_24h_pct": 4.65,
-    "sol_market_cap_usd": 36583392330.51737,
-    "sol_24h_volume_usd": 4133141945.2461367,
-    "solana_tvl_usd": 4140749309,
-    "solana_tvl_change_24h_pct": 3.78,
-    "solana_dex_volume_24h_usd": 1729372367.4500003,
+    "sol_price_usd": 60.36,
+    "sol_price_change_24h_pct": -2.47,
+    "sol_market_cap_usd": 35840802734.22822,
+    "sol_24h_volume_usd": 4155759223.2288375,
+    "solana_tvl_usd": 4131951670,
+    "solana_tvl_change_24h_pct": 3.56,
+    "solana_dex_volume_24h_usd": 1201280813.4500003,
     "solana_stablecoin_supply_usd": 12482524519.439999,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
@@ -143,10 +143,18 @@
   },
   "anomalies": [
     {
+      "metric": "avg_tps_recent",
+      "severity": "critical",
+      "message": "TPS spike: 2988.65 vs rolling baseline 1859.44 (60.7%).",
+      "value": 2988.65,
+      "baseline": 1859.44,
+      "deviation_pct": 60.7
+    },
+    {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 5.19% (>= 5% threshold).",
-      "value": 5.19,
+      "message": "Validator delinquency at 5.49% (>= 5% threshold).",
+      "value": 5.49,
       "threshold": 5
     }
   ]
