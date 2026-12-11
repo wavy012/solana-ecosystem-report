@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-11T00:29:30+00:00",
+  "generated_at_utc": "2026-12-11T15:37:18+00:00",
   "network_performance": {
-    "current_slot": 480001251,
+    "current_slot": 480255036,
     "current_epoch": 1111,
-    "epoch_progress_pct": 11.4,
-    "slot_index_in_epoch": 49252,
+    "epoch_progress_pct": 70.15,
+    "slot_index_in_epoch": 303036,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1930.8,
-    "max_tps_recent": 2611.2,
-    "avg_slot_time_ms": 214.4,
-    "latest_block_time_unix": 1796948963,
+    "avg_tps_recent": 2214.54,
+    "max_tps_recent": 3029.6,
+    "avg_slot_time_ms": 215.25,
+    "latest_block_time_unix": 1797003428,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -89,19 +89,19 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.41,
+    "avg_commission_pct": 13.56,
     "median_commission_pct": 5.0,
-    "zero_commission_validator_count": 207
+    "zero_commission_validator_count": 206
   },
   "economic_indicators": {
-    "sol_price_usd": 57.84,
-    "sol_price_change_24h_pct": -6.62,
-    "sol_market_cap_usd": 34361642362.461945,
-    "sol_24h_volume_usd": 2780944970.1708136,
-    "solana_tvl_usd": 4059018828,
-    "solana_tvl_change_24h_pct": -2.1,
-    "solana_dex_volume_24h_usd": 1317957366.38,
-    "solana_stablecoin_supply_usd": 13746754993.93,
+    "sol_price_usd": 56.38,
+    "sol_price_change_24h_pct": -4.63,
+    "sol_market_cap_usd": 33487315812.76299,
+    "sol_24h_volume_usd": 2308858601.2323337,
+    "solana_tvl_usd": 3991814254,
+    "solana_tvl_change_24h_pct": -6.22,
+    "solana_dex_volume_24h_usd": 1106304857.45,
+    "solana_stablecoin_supply_usd": 13247320419.41,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
   },
