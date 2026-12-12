@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-12T07:58:38+00:00",
+  "generated_at_utc": "2026-12-12T23:50:09+00:00",
   "network_performance": {
-    "current_slot": 480529761,
+    "current_slot": 480795871,
     "current_epoch": 1112,
-    "epoch_progress_pct": 33.74,
-    "slot_index_in_epoch": 145761,
+    "epoch_progress_pct": 95.34,
+    "slot_index_in_epoch": 411871,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1321.93,
-    "max_tps_recent": 1610.97,
-    "avg_slot_time_ms": 213.15,
-    "latest_block_time_unix": 1797062310,
+    "avg_tps_recent": 1717.99,
+    "max_tps_recent": 2136.5,
+    "avg_slot_time_ms": 214.35,
+    "latest_block_time_unix": 1797119401,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 636,
-    "delinquent_validator_count": 45,
-    "delinquency_pct": 6.61,
+    "active_validator_count": 638,
+    "delinquent_validator_count": 43,
+    "delinquency_pct": 6.31,
     "total_active_stake_sol": 414695850.95,
     "top_validators_by_stake": [
       {
@@ -89,19 +89,19 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.56,
+    "avg_commission_pct": 13.98,
     "median_commission_pct": 5.0,
-    "zero_commission_validator_count": 206
+    "zero_commission_validator_count": 204
   },
   "economic_indicators": {
-    "sol_price_usd": 57.86,
-    "sol_price_change_24h_pct": 2.03,
-    "sol_market_cap_usd": 34386233244.773254,
-    "sol_24h_volume_usd": 3261573829.0421815,
-    "solana_tvl_usd": 4019047038,
-    "solana_tvl_change_24h_pct": -0.23,
-    "solana_dex_volume_24h_usd": 1110788663.98,
-    "solana_stablecoin_supply_usd": 13342456764.24,
+    "sol_price_usd": 57.04,
+    "sol_price_change_24h_pct": -0.31,
+    "sol_market_cap_usd": 33894992518.50255,
+    "sol_24h_volume_usd": 1818055773.4348493,
+    "solana_tvl_usd": 4013762751,
+    "solana_tvl_change_24h_pct": -0.36,
+    "solana_dex_volume_24h_usd": 1107680175.98,
+    "solana_stablecoin_supply_usd": 13333147445.66,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
   },
@@ -143,18 +143,10 @@
   },
   "anomalies": [
     {
-      "metric": "avg_tps_recent",
-      "severity": "warning",
-      "message": "TPS drop: 1321.93 vs rolling baseline 1956.17 (-32.4%).",
-      "value": 1321.93,
-      "baseline": 1956.17,
-      "deviation_pct": -32.4
-    },
-    {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 6.61% (>= 5% threshold).",
-      "value": 6.61,
+      "message": "Validator delinquency at 6.31% (>= 5% threshold).",
+      "value": 6.31,
       "threshold": 5
     }
   ]
