@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-17T00:27:37+00:00",
+  "generated_at_utc": "2026-12-17T06:23:03+00:00",
   "network_performance": {
-    "current_slot": 482403738,
+    "current_slot": 482503293,
     "current_epoch": 1116,
-    "epoch_progress_pct": 67.53,
-    "slot_index_in_epoch": 291739,
+    "epoch_progress_pct": 90.58,
+    "slot_index_in_epoch": 391293,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1903.67,
-    "max_tps_recent": 2668.47,
-    "avg_slot_time_ms": 215.35,
-    "latest_block_time_unix": 1797467243,
+    "avg_tps_recent": 1257.04,
+    "max_tps_recent": 1952.28,
+    "avg_slot_time_ms": 214.31,
+    "latest_block_time_unix": 1797488576,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -89,19 +89,19 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.92,
+    "avg_commission_pct": 13.77,
     "median_commission_pct": 5,
-    "zero_commission_validator_count": 203
+    "zero_commission_validator_count": 204
   },
   "economic_indicators": {
-    "sol_price_usd": 54.01,
-    "sol_price_change_24h_pct": -2.02,
-    "sol_market_cap_usd": 32159962116.27848,
-    "sol_24h_volume_usd": 2110018310.8586347,
-    "solana_tvl_usd": 3813625783,
-    "solana_tvl_change_24h_pct": -2.2,
-    "solana_dex_volume_24h_usd": 1079370716.32,
-    "solana_stablecoin_supply_usd": 13217876847.85,
+    "sol_price_usd": 55.67,
+    "sol_price_change_24h_pct": 0.36,
+    "sol_market_cap_usd": 33157835083.30649,
+    "sol_24h_volume_usd": 2122246936.2723808,
+    "solana_tvl_usd": 3880790993,
+    "solana_tvl_change_24h_pct": 0.46,
+    "solana_dex_volume_24h_usd": 1110208967.76,
+    "solana_stablecoin_supply_usd": 13121087196.720001,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
   },
@@ -142,6 +142,14 @@
     "sample_block": "RPC error calling getBlock: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1'}"
   },
   "anomalies": [
+    {
+      "metric": "avg_tps_recent",
+      "severity": "warning",
+      "message": "TPS drop: 1257.04 vs rolling baseline 1822.53 (-31.0%).",
+      "value": 1257.04,
+      "baseline": 1822.53,
+      "deviation_pct": -31.0
+    },
     {
       "metric": "delinquency_pct",
       "severity": "warning",
