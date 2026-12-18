@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-18T19:26:54+00:00",
+  "generated_at_utc": "2026-12-18T22:58:25+00:00",
   "network_performance": {
-    "current_slot": 483119621,
+    "current_slot": 483178031,
     "current_epoch": 1118,
-    "epoch_progress_pct": 33.25,
-    "slot_index_in_epoch": 143621,
+    "epoch_progress_pct": 46.77,
+    "slot_index_in_epoch": 202032,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 2359.39,
-    "max_tps_recent": 2915.82,
-    "avg_slot_time_ms": 217.37,
-    "latest_block_time_unix": 1797622005,
+    "avg_tps_recent": 1852.11,
+    "max_tps_recent": 2185.75,
+    "avg_slot_time_ms": 218.2,
+    "latest_block_time_unix": 1797634694,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 639,
-    "delinquent_validator_count": 45,
-    "delinquency_pct": 6.58,
+    "active_validator_count": 640,
+    "delinquent_validator_count": 44,
+    "delinquency_pct": 6.43,
     "total_active_stake_sol": 413000497.43,
     "top_validators_by_stake": [
       {
@@ -89,17 +89,17 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.38,
-    "median_commission_pct": 5,
+    "avg_commission_pct": 13.51,
+    "median_commission_pct": 5.0,
     "zero_commission_validator_count": 207
   },
   "economic_indicators": {
-    "sol_price_usd": 57.7,
-    "sol_price_change_24h_pct": -0.38,
-    "sol_market_cap_usd": 34376904960.42226,
-    "sol_24h_volume_usd": 2774864815.084833,
-    "solana_tvl_usd": 3919458521,
-    "solana_tvl_change_24h_pct": 1.78,
+    "sol_price_usd": 57.78,
+    "sol_price_change_24h_pct": 0.72,
+    "sol_market_cap_usd": 34420998514.597626,
+    "sol_24h_volume_usd": 3027298945.852304,
+    "solana_tvl_usd": 3970831155,
+    "solana_tvl_change_24h_pct": 3.11,
     "solana_dex_volume_24h_usd": 1067263875.59,
     "solana_stablecoin_supply_usd": 13325011590.02,
     "median_tx_fee_lamports": null,
@@ -143,18 +143,10 @@
   },
   "anomalies": [
     {
-      "metric": "avg_tps_recent",
-      "severity": "warning",
-      "message": "TPS spike: 2359.39 vs rolling baseline 1738.86 (35.7%).",
-      "value": 2359.39,
-      "baseline": 1738.86,
-      "deviation_pct": 35.7
-    },
-    {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 6.58% (>= 5% threshold).",
-      "value": 6.58,
+      "message": "Validator delinquency at 6.43% (>= 5% threshold).",
+      "value": 6.43,
       "threshold": 5
     }
   ]
