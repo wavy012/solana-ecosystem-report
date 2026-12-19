@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-19T13:27:59+00:00",
+  "generated_at_utc": "2026-12-19T17:47:12+00:00",
   "network_performance": {
-    "current_slot": 483418509,
+    "current_slot": 483490453,
     "current_epoch": 1119,
-    "epoch_progress_pct": 2.43,
-    "slot_index_in_epoch": 10511,
+    "epoch_progress_pct": 19.09,
+    "slot_index_in_epoch": 82453,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1078.17,
-    "max_tps_recent": 1250.5,
-    "avg_slot_time_ms": 215.77,
-    "latest_block_time_unix": 1797686870,
+    "avg_tps_recent": 1613.23,
+    "max_tps_recent": 2441.32,
+    "avg_slot_time_ms": 215.88,
+    "latest_block_time_unix": 1797702423,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -94,12 +94,12 @@
     "zero_commission_validator_count": 206
   },
   "economic_indicators": {
-    "sol_price_usd": 60.17,
-    "sol_price_change_24h_pct": 9.78,
-    "sol_market_cap_usd": 35847955948.6528,
-    "sol_24h_volume_usd": 3543595299.249554,
-    "solana_tvl_usd": 4082409531,
-    "solana_tvl_change_24h_pct": 4.45,
+    "sol_price_usd": 59.47,
+    "sol_price_change_24h_pct": 3.72,
+    "sol_market_cap_usd": 35427759587.95859,
+    "sol_24h_volume_usd": 2900211995.7965827,
+    "solana_tvl_usd": 4080522686,
+    "solana_tvl_change_24h_pct": 4.4,
     "solana_dex_volume_24h_usd": 1014526170.6699998,
     "solana_stablecoin_supply_usd": 13198854795.880001,
     "median_tx_fee_lamports": null,
@@ -142,14 +142,6 @@
     "sample_block": "RPC error calling getBlock: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1'}"
   },
   "anomalies": [
-    {
-      "metric": "avg_tps_recent",
-      "severity": "warning",
-      "message": "TPS drop: 1078.17 vs rolling baseline 1748.83 (-38.3%).",
-      "value": 1078.17,
-      "baseline": 1748.83,
-      "deviation_pct": -38.3
-    },
     {
       "metric": "delinquency_pct",
       "severity": "warning",
