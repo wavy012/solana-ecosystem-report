@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-19T20:48:01+00:00",
+  "generated_at_utc": "2026-12-19T23:41:11+00:00",
   "network_performance": {
-    "current_slot": 483540487,
+    "current_slot": 483588564,
     "current_epoch": 1119,
-    "epoch_progress_pct": 30.67,
-    "slot_index_in_epoch": 132487,
+    "epoch_progress_pct": 41.8,
+    "slot_index_in_epoch": 180564,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1660.83,
-    "max_tps_recent": 2061.03,
-    "avg_slot_time_ms": 216.41,
-    "latest_block_time_unix": 1797713272,
+    "avg_tps_recent": 1525.73,
+    "max_tps_recent": 2372.25,
+    "avg_slot_time_ms": 216.29,
+    "latest_block_time_unix": 1797723663,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 636,
-    "delinquent_validator_count": 49,
-    "delinquency_pct": 7.15,
+    "active_validator_count": 637,
+    "delinquent_validator_count": 48,
+    "delinquency_pct": 7.01,
     "total_active_stake_sol": 413653595.05,
     "top_validators_by_stake": [
       {
@@ -89,17 +89,17 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.29,
-    "median_commission_pct": 5.0,
+    "avg_commission_pct": 13.43,
+    "median_commission_pct": 5,
     "zero_commission_validator_count": 206
   },
   "economic_indicators": {
-    "sol_price_usd": 59.89,
-    "sol_price_change_24h_pct": 4.61,
-    "sol_market_cap_usd": 35680507009.97123,
-    "sol_24h_volume_usd": 2767361090.001387,
-    "solana_tvl_usd": 4061243338,
-    "solana_tvl_change_24h_pct": 3.91,
+    "sol_price_usd": 60.35,
+    "sol_price_change_24h_pct": 4.43,
+    "sol_market_cap_usd": 35949264639.190125,
+    "sol_24h_volume_usd": 2507732447.564371,
+    "solana_tvl_usd": 4068326286,
+    "solana_tvl_change_24h_pct": 4.09,
     "solana_dex_volume_24h_usd": 1014526170.6699998,
     "solana_stablecoin_supply_usd": 13198854795.880001,
     "median_tx_fee_lamports": null,
@@ -145,8 +145,8 @@
     {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 7.15% (>= 5% threshold).",
-      "value": 7.15,
+      "message": "Validator delinquency at 7.01% (>= 5% threshold).",
+      "value": 7.01,
       "threshold": 5
     }
   ]
