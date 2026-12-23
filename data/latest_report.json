@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-23T07:34:00+00:00",
+  "generated_at_utc": "2026-12-23T15:26:28+00:00",
   "network_performance": {
-    "current_slot": 484916982,
+    "current_slot": 485048048,
     "current_epoch": 1122,
-    "epoch_progress_pct": 49.3,
-    "slot_index_in_epoch": 212982,
+    "epoch_progress_pct": 79.64,
+    "slot_index_in_epoch": 344048,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1373.5,
-    "max_tps_recent": 1710.35,
-    "avg_slot_time_ms": 216.77,
-    "latest_block_time_unix": 1798011231,
+    "avg_tps_recent": 2177.18,
+    "max_tps_recent": 2942.28,
+    "avg_slot_time_ms": 216.56,
+    "latest_block_time_unix": 1798039578,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -89,18 +89,18 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.54,
+    "avg_commission_pct": 14.11,
     "median_commission_pct": 5,
-    "zero_commission_validator_count": 206
+    "zero_commission_validator_count": 203
   },
   "economic_indicators": {
-    "sol_price_usd": 58.94,
-    "sol_price_change_24h_pct": 3.61,
-    "sol_market_cap_usd": 35162148660.51172,
-    "sol_24h_volume_usd": 3570210332.603044,
-    "solana_tvl_usd": 3994235137,
-    "solana_tvl_change_24h_pct": 1.05,
-    "solana_dex_volume_24h_usd": 1256033108.38,
+    "sol_price_usd": 58.13,
+    "sol_price_change_24h_pct": 1.43,
+    "sol_market_cap_usd": 34660436309.65374,
+    "sol_24h_volume_usd": 3804265257.03135,
+    "solana_tvl_usd": 4001441463,
+    "solana_tvl_change_24h_pct": 1.23,
+    "solana_dex_volume_24h_usd": 1448221498.38,
     "solana_stablecoin_supply_usd": 13096672040.06,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
@@ -142,6 +142,14 @@
     "sample_block": "RPC error calling getBlock: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1'}"
   },
   "anomalies": [
+    {
+      "metric": "avg_tps_recent",
+      "severity": "warning",
+      "message": "TPS spike: 2177.18 vs rolling baseline 1653.1 (31.7%).",
+      "value": 2177.18,
+      "baseline": 1653.1,
+      "deviation_pct": 31.7
+    },
     {
       "metric": "delinquency_pct",
       "severity": "warning",
