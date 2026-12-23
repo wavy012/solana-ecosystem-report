@@ -1,56 +1,55 @@
 # Solana Ecosystem Report
-_Generated 2026-12-23T15:26:28+00:00_
+_Generated 2026-12-23T20:50:35+00:00_
 
 ## Anomalies
 
-- **[WARNING]** TPS spike: 2177.18 vs rolling baseline 1653.1 (31.7%).
-- **[WARNING]** Validator delinquency at 7.1% (>= 5% threshold).
+- **[WARNING]** Validator delinquency at 7.25% (>= 5% threshold).
 
 ## Network performance
 
 | Metric | Value |
 |---|---|
-| Current slot | 485,048,048 |
-| Current epoch | 1,122 |
-| Epoch progress | 79.64% |
-| Avg TPS (recent) | 2,177.18 |
-| Max TPS (recent) | 2,942.28 |
-| Avg slot time | 216.56 ms |
+| Current slot | 485,138,035 |
+| Current epoch | 1,123 |
+| Epoch progress | 0.47% |
+| Avg TPS (recent) | 2,054.04 |
+| Max TPS (recent) | 2,528.02 |
+| Avg slot time | 215.57 ms |
 | Cluster health | ok |
 
 ## Validator status
 
-- Active validators: **641**
-- Delinquent validators: **49**
-- Delinquency rate: **7.1%**
-- Total active stake: **416,281,809.47 SOL**
-- Median commission: **5%**
+- Active validators: **640**
+- Delinquent validators: **50**
+- Delinquency rate: **7.25%**
+- Total active stake: **416,202,154.94 SOL**
+- Median commission: **5.0%**
 
 ### Top validators by stake
 
 | # | Vote account | Stake (SOL) | Share | Commission |
 |---|---|---|---|---|
-| 1 | `CcaHc2L4…` | 16,724,183.07 | 4.018% | 7% |
-| 2 | `he1iusun…` | 16,297,726.99 | 3.915% | 0% |
-| 3 | `3N7s9zXM…` | 11,071,957.04 | 2.66% | 0% |
-| 4 | `51JBzSTU…` | 10,439,982.95 | 2.508% | 10% |
-| 5 | `8GbwASqd…` | 9,876,489.36 | 2.373% | 0% |
-| 6 | `26pV97Ce…` | 9,256,642.44 | 2.224% | 7% |
-| 7 | `CatzoSMU…` | 8,918,133.13 | 2.142% | 5% |
-| 8 | `9QU2QSxh…` | 8,112,295.94 | 1.949% | 7% |
-| 9 | `DumiCKHV…` | 6,942,384.35 | 1.668% | 0% |
-| 10 | `DdCNGDpP…` | 6,544,999.02 | 1.572% | 5% |
+| 1 | `CcaHc2L4…` | 16,735,593.77 | 4.021% | 7% |
+| 2 | `he1iusun…` | 16,308,047.44 | 3.918% | 0% |
+| 3 | `3N7s9zXM…` | 11,091,278.5 | 2.665% | 0% |
+| 4 | `51JBzSTU…` | 10,473,619.1 | 2.516% | 10% |
+| 5 | `8GbwASqd…` | 9,878,025.84 | 2.373% | 0% |
+| 6 | `26pV97Ce…` | 9,256,039.44 | 2.224% | 7% |
+| 7 | `CatzoSMU…` | 8,923,483.25 | 2.144% | 5% |
+| 8 | `9QU2QSxh…` | 8,127,460.17 | 1.953% | 7% |
+| 9 | `DumiCKHV…` | 6,950,411.75 | 1.67% | 0% |
+| 10 | `DdCNGDpP…` | 6,576,669.34 | 1.58% | 5% |
 
 ## Economic indicators
 
 | Metric | Value |
 |---|---|
-| SOL price | $58.13 |
-| 24h price change | 1.43% |
-| Market cap | $34,660,436,309.65374 |
-| 24h volume | $3,804,265,257.03135 |
-| Solana TVL | $4,001,441,463 |
-| TVL 24h change | 1.23% |
+| SOL price | $59.42 |
+| 24h price change | 0.09% |
+| Market cap | $35,442,743,184.85082 |
+| 24h volume | $3,679,460,798.952975 |
+| Solana TVL | $4,015,524,694 |
+| TVL 24h change | 1.59% |
 | DEX volume (24h) | $1,448,221,498.38 |
 | Stablecoin supply | $13,096,672,040.06 |
 | Median tx fee | — |
