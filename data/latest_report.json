@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-26T06:55:33+00:00",
+  "generated_at_utc": "2026-12-26T13:55:55+00:00",
   "network_performance": {
-    "current_slot": 486104492,
+    "current_slot": 486221307,
     "current_epoch": 1125,
-    "epoch_progress_pct": 24.19,
-    "slot_index_in_epoch": 104493,
+    "epoch_progress_pct": 51.23,
+    "slot_index_in_epoch": 221307,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 1686.24,
-    "max_tps_recent": 2181.97,
-    "avg_slot_time_ms": 216.03,
-    "latest_block_time_unix": 1798268123,
+    "avg_tps_recent": 1473.78,
+    "max_tps_recent": 1894.83,
+    "avg_slot_time_ms": 214.88,
+    "latest_block_time_unix": 1798293344,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 637,
-    "delinquent_validator_count": 54,
-    "delinquency_pct": 7.81,
+    "active_validator_count": 636,
+    "delinquent_validator_count": 55,
+    "delinquency_pct": 7.96,
     "total_active_stake_sol": 416799548.16,
     "top_validators_by_stake": [
       {
@@ -89,18 +89,18 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.61,
-    "median_commission_pct": 5,
-    "zero_commission_validator_count": 204
+    "avg_commission_pct": 13.79,
+    "median_commission_pct": 5.0,
+    "zero_commission_validator_count": 202
   },
   "economic_indicators": {
-    "sol_price_usd": 59.78,
-    "sol_price_change_24h_pct": -3.04,
-    "sol_market_cap_usd": 35667864985.30281,
-    "sol_24h_volume_usd": 1893477129.0605588,
-    "solana_tvl_usd": 4061825292,
-    "solana_tvl_change_24h_pct": -0.83,
-    "solana_dex_volume_24h_usd": 1385693794.48,
+    "sol_price_usd": 60.17,
+    "sol_price_change_24h_pct": -2.4,
+    "sol_market_cap_usd": 35901304782.07455,
+    "sol_24h_volume_usd": 1540685088.3103223,
+    "solana_tvl_usd": 4059077680,
+    "solana_tvl_change_24h_pct": -0.9,
+    "solana_dex_volume_24h_usd": 1245638499.48,
     "solana_stablecoin_supply_usd": 12916036496.68,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
@@ -145,8 +145,8 @@
     {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 7.81% (>= 5% threshold).",
-      "value": 7.81,
+      "message": "Validator delinquency at 7.96% (>= 5% threshold).",
+      "value": 7.96,
       "threshold": 5
     }
   ]
