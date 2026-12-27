@@ -1,5 +1,5 @@
 # Solana Ecosystem Report
-_Generated 2026-12-26T22:35:13+00:00_
+_Generated 2026-12-27T02:10:50+00:00_
 
 ## Anomalies
 
@@ -9,12 +9,12 @@ _Generated 2026-12-26T22:35:13+00:00_
 
 | Metric | Value |
 |---|---|
-| Current slot | 486,365,344 |
+| Current slot | 486,425,313 |
 | Current epoch | 1,125 |
-| Epoch progress | 84.57% |
-| Avg TPS (recent) | 2,100.37 |
-| Max TPS (recent) | 2,540.52 |
-| Avg slot time | 217.08 ms |
+| Epoch progress | 98.45% |
+| Avg TPS (recent) | 2,126.57 |
+| Max TPS (recent) | 2,698.93 |
+| Avg slot time | 215.98 ms |
 | Cluster health | ok |
 
 ## Validator status
@@ -44,14 +44,14 @@ _Generated 2026-12-26T22:35:13+00:00_
 
 | Metric | Value |
 |---|---|
-| SOL price | $59.69 |
-| 24h price change | -2.82% |
-| Market cap | $35,613,272,220.96471 |
-| 24h volume | $1,250,213,415.7662845 |
-| Solana TVL | $4,069,901,021 |
-| TVL 24h change | -0.63% |
-| DEX volume (24h) | $1,245,638,499.48 |
-| Stablecoin supply | $12,916,036,496.68 |
+| SOL price | $59.89 |
+| 24h price change | -2.2% |
+| Market cap | $35,657,640,595.861244 |
+| 24h volume | $1,249,063,070.6626651 |
+| Solana TVL | $4,051,029,242 |
+| TVL 24h change | -1.02% |
+| DEX volume (24h) | $1,038,249,716.7199999 |
+| Stablecoin supply | $13,000,591,527.26 |
 | Median tx fee | — |
 | Est. REV / block | $— |
 
