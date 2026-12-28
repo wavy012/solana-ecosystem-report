@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-27T20:52:03+00:00",
+  "generated_at_utc": "2026-12-28T00:29:49+00:00",
   "network_performance": {
-    "current_slot": 486736544,
+    "current_slot": 486796972,
     "current_epoch": 1126,
-    "epoch_progress_pct": 70.5,
-    "slot_index_in_epoch": 304545,
+    "epoch_progress_pct": 84.48,
+    "slot_index_in_epoch": 364972,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 2746.1,
-    "max_tps_recent": 4032.02,
-    "avg_slot_time_ms": 215.73,
-    "latest_block_time_unix": 1798404712,
+    "avg_tps_recent": 1676.28,
+    "max_tps_recent": 2486.75,
+    "avg_slot_time_ms": 216.78,
+    "latest_block_time_unix": 1798417781,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -94,13 +94,13 @@
     "zero_commission_validator_count": 205
   },
   "economic_indicators": {
-    "sol_price_usd": 60.62,
-    "sol_price_change_24h_pct": 0.64,
-    "sol_market_cap_usd": 36169411804.95426,
-    "sol_24h_volume_usd": 1139056626.6916525,
-    "solana_tvl_usd": 4102145734,
-    "solana_tvl_change_24h_pct": -0.11,
-    "solana_dex_volume_24h_usd": 908110209.4,
+    "sol_price_usd": 59.71,
+    "sol_price_change_24h_pct": -0.45,
+    "sol_market_cap_usd": 35649097838.968346,
+    "sol_24h_volume_usd": 1227466664.6689792,
+    "solana_tvl_usd": 4068899674,
+    "solana_tvl_change_24h_pct": -0.92,
+    "solana_dex_volume_24h_usd": 860117176.2300001,
     "solana_stablecoin_supply_usd": 13000591527.26,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
@@ -142,14 +142,6 @@
     "sample_block": "RPC error calling getBlock: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1'}"
   },
   "anomalies": [
-    {
-      "metric": "avg_tps_recent",
-      "severity": "warning",
-      "message": "TPS spike: 2746.1 vs rolling baseline 1782.2 (54.1%).",
-      "value": 2746.1,
-      "baseline": 1782.2,
-      "deviation_pct": 54.1
-    },
     {
       "metric": "delinquency_pct",
       "severity": "warning",
