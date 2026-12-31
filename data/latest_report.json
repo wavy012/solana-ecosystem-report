@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-31T15:11:17+00:00",
+  "generated_at_utc": "2026-12-31T21:28:28+00:00",
   "network_performance": {
-    "current_slot": 488238870,
+    "current_slot": 488343393,
     "current_epoch": 1130,
-    "epoch_progress_pct": 18.26,
-    "slot_index_in_epoch": 78870,
+    "epoch_progress_pct": 42.45,
+    "slot_index_in_epoch": 183393,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 3099.33,
-    "max_tps_recent": 4105.93,
-    "avg_slot_time_ms": 216.83,
-    "latest_block_time_unix": 1798729868,
+    "avg_tps_recent": 2728.27,
+    "max_tps_recent": 3521.0,
+    "avg_slot_time_ms": 216.93,
+    "latest_block_time_unix": 1798752498,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -94,12 +94,12 @@
     "zero_commission_validator_count": 206
   },
   "economic_indicators": {
-    "sol_price_usd": 61.17,
-    "sol_price_change_24h_pct": 1.28,
-    "sol_market_cap_usd": 36509388943.76044,
-    "sol_24h_volume_usd": 3118420267.1301947,
-    "solana_tvl_usd": 3943809850,
-    "solana_tvl_change_24h_pct": -3.31,
+    "sol_price_usd": 59.92,
+    "sol_price_change_24h_pct": 1.6,
+    "sol_market_cap_usd": 35787303911.617676,
+    "sol_24h_volume_usd": 3204930562.0471163,
+    "solana_tvl_usd": 4048516654,
+    "solana_tvl_change_24h_pct": -0.74,
     "solana_dex_volume_24h_usd": 1249933797.01,
     "solana_stablecoin_supply_usd": 12844214761.23,
     "median_tx_fee_lamports": null,
@@ -142,14 +142,6 @@
     "sample_block": "RPC error calling getBlock: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1'}"
   },
   "anomalies": [
-    {
-      "metric": "avg_tps_recent",
-      "severity": "warning",
-      "message": "TPS spike: 3099.33 vs rolling baseline 2155.01 (43.8%).",
-      "value": 3099.33,
-      "baseline": 2155.01,
-      "deviation_pct": 43.8
-    },
     {
       "metric": "delinquency_pct",
       "severity": "warning",
