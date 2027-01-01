@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2027-01-01T17:53:23+00:00",
+  "generated_at_utc": "2027-01-01T23:08:43+00:00",
   "network_performance": {
-    "current_slot": 488683453,
+    "current_slot": 488770892,
     "current_epoch": 1131,
-    "epoch_progress_pct": 21.17,
-    "slot_index_in_epoch": 91453,
+    "epoch_progress_pct": 41.41,
+    "slot_index_in_epoch": 178892,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 2776.2,
-    "max_tps_recent": 3467.03,
-    "avg_slot_time_ms": 217.03,
-    "latest_block_time_unix": 1798825993,
+    "avg_tps_recent": 3258.74,
+    "max_tps_recent": 4170.8,
+    "avg_slot_time_ms": 216.03,
+    "latest_block_time_unix": 1798844914,
     "cluster_health": "ok"
   },
   "validator_status": {
@@ -94,12 +94,12 @@
     "zero_commission_validator_count": 205
   },
   "economic_indicators": {
-    "sol_price_usd": 61.04,
-    "sol_price_change_24h_pct": 3.0,
-    "sol_market_cap_usd": 36430721357.096054,
-    "sol_24h_volume_usd": 1480521288.5777605,
-    "solana_tvl_usd": 4100913717,
-    "solana_tvl_change_24h_pct": 4.76,
+    "sol_price_usd": 58.76,
+    "sol_price_change_24h_pct": -1.89,
+    "sol_market_cap_usd": 35076906550.66513,
+    "sol_24h_volume_usd": 1548183717.1963148,
+    "solana_tvl_usd": 4066544925,
+    "solana_tvl_change_24h_pct": 3.88,
     "solana_dex_volume_24h_usd": 1376495948.06,
     "solana_stablecoin_supply_usd": 12917615059.320002,
     "median_tx_fee_lamports": null,
@@ -142,6 +142,14 @@
     "sample_block": "RPC error calling getBlock: {'code': -32015, 'message': 'Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1'}"
   },
   "anomalies": [
+    {
+      "metric": "avg_tps_recent",
+      "severity": "warning",
+      "message": "TPS spike: 3258.74 vs rolling baseline 2296.28 (41.9%).",
+      "value": 3258.74,
+      "baseline": 2296.28,
+      "deviation_pct": 41.9
+    },
     {
       "metric": "delinquency_pct",
       "severity": "warning",
