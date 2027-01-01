@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-31T21:28:28+00:00",
+  "generated_at_utc": "2027-01-01T01:59:58+00:00",
   "network_performance": {
-    "current_slot": 488343393,
+    "current_slot": 488418727,
     "current_epoch": 1130,
-    "epoch_progress_pct": 42.45,
-    "slot_index_in_epoch": 183393,
+    "epoch_progress_pct": 59.89,
+    "slot_index_in_epoch": 258728,
     "slots_in_epoch": 432000,
-    "avg_tps_recent": 2728.27,
-    "max_tps_recent": 3521.0,
-    "avg_slot_time_ms": 216.93,
-    "latest_block_time_unix": 1798752498,
+    "avg_tps_recent": 2067.33,
+    "max_tps_recent": 3090.92,
+    "avg_slot_time_ms": 216.26,
+    "latest_block_time_unix": 1798768787,
     "cluster_health": "ok"
   },
   "validator_status": {
-    "active_validator_count": 637,
-    "delinquent_validator_count": 56,
-    "delinquency_pct": 8.08,
+    "active_validator_count": 636,
+    "delinquent_validator_count": 57,
+    "delinquency_pct": 8.23,
     "total_active_stake_sol": 416529036.36,
     "top_validators_by_stake": [
       {
@@ -89,19 +89,19 @@
         "commission_pct": 5
       }
     ],
-    "avg_commission_pct": 13.59,
-    "median_commission_pct": 5,
-    "zero_commission_validator_count": 206
+    "avg_commission_pct": 13.77,
+    "median_commission_pct": 5.0,
+    "zero_commission_validator_count": 205
   },
   "economic_indicators": {
-    "sol_price_usd": 59.92,
-    "sol_price_change_24h_pct": 1.6,
-    "sol_market_cap_usd": 35787303911.617676,
-    "sol_24h_volume_usd": 3204930562.0471163,
-    "solana_tvl_usd": 4048516654,
-    "solana_tvl_change_24h_pct": -0.74,
-    "solana_dex_volume_24h_usd": 1249933797.01,
-    "solana_stablecoin_supply_usd": 12844214761.23,
+    "sol_price_usd": 59.55,
+    "sol_price_change_24h_pct": -2.28,
+    "sol_market_cap_usd": 35559013285.447716,
+    "sol_24h_volume_usd": 2804248767.395152,
+    "solana_tvl_usd": 4068628064,
+    "solana_tvl_change_24h_pct": -0.03,
+    "solana_dex_volume_24h_usd": 1331052138.36,
+    "solana_stablecoin_supply_usd": 12917615059.320002,
     "median_tx_fee_lamports": null,
     "estimated_rev_usd_per_block": null
   },
@@ -145,8 +145,8 @@
     {
       "metric": "delinquency_pct",
       "severity": "warning",
-      "message": "Validator delinquency at 8.08% (>= 5% threshold).",
-      "value": 8.08,
+      "message": "Validator delinquency at 8.23% (>= 5% threshold).",
+      "value": 8.23,
       "threshold": 5
     }
   ]
